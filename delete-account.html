@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hapus Akun - MKAI Connect</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: #f4f4f9; color: #333; line-height: 1.6; padding: 20px; }
+        .container { max-width: 500px; margin: 40px auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h2 { color: #0056b3; margin-top: 0; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; }
+        input[type="email"], input[type="text"] { width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #e74c3c; color: white; padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer; width: 100%; font-size: 16px; font-weight: bold; }
+        button:hover { background-color: #c0392b; }
+        .note { font-size: 0.9em; color: #666; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Request Account Deletion</h2>
+    <p>Please fill out this form to request the permanent deletion of your MKAI Connect account and all associated data.</p>
+    
+    <form action="https://formspree.io/f/maqakpjy" method="POST">
+        
+        <label for="email">Email Address (Registered Account):</label>
+        <input type="email" id="email" name="email" required placeholder="omar@example.com">
+        
+        <label for="userid">Member ID / Username (Optional):</label>
+        <input type="text" id="userid" name="userid" placeholder="e.g., 12345">
+        
+        <button type="submit">Submit Deletion Request</button>
+    </form>
+
+    <div class="note">
+        <p><strong>Note:</strong> Upon submitting this request, your account data will be permanently removed from our databases within 14 days. You will receive an email confirmation once the process is complete.</p>
+    </div>
+</div>
+
+</body>
+</html>
